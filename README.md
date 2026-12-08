@@ -114,6 +114,8 @@ rt.onError((e) => console.warn(e.code, e.message));
 
 ## Voice and video calls
 
+> **Pilot beta.** RTC is in pilot beta, so your account needs access first: request it in the Zapiack dashboard under **RTC**. Until you are approved, creating a room, starting a call or minting a token fails with HTTP 403 and the error code `calls_pilot_access_required`.
+
 Calls are a separate entry, so apps that only use push or messaging never load WebRTC.
 
 ```

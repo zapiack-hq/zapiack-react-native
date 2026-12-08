@@ -2,6 +2,16 @@
 
 All notable changes to @zapiack/react-native are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## 0.3.0
+
+- Needs Zapiack for Android 0.3.0. Urgent pushes drop down from the top on Android.
+- Laid-out designs: extra text with its own style, shaped pictures, up to six buttons with icons (your own too, on Android), round and raised buttons.
+
+## 0.2.1
+
+- Fixed: a `ZapiackCall` or `ZapiackRealtime` built without a `url` never connected. An option passed as `undefined` replaced the default address, so every attempt failed quietly and was retried. Options left undefined now keep their defaults.
+- Voice & Video is in pilot beta. An account needs access before it can create a room, start a call or mint a call token; until then those requests fail with HTTP 403 and the error code `calls_pilot_access_required`. Request access in the Zapiack dashboard under Voice & Video.
+
 ## 0.2.0
 
 - Realtime: `ZapiackRealtime` for live messages over one WebSocket (pure JavaScript): channels, presence, signals, resume after a dropped connection.
