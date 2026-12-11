@@ -1,6 +1,6 @@
 {
   "name": "@zapiack/react-native",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Push notifications, live messaging and voice & video calls for React Native with Zapiack.",
   "license": "MIT",
   "author": "Zapiack <support@zapiack.com>",
